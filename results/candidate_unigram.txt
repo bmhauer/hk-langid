@@ -1,0 +1,222 @@
+Starting language identification.
+Ciphertext file(s): candidate_languages/candidate_tests/*.tra (candidate_languages/candidate_tests/arabic.tra candidate_languages/candidate_tests/english.tra candidate_languages/candidate_tests/esperanto.tra candidate_languages/candidate_tests/french.tra candidate_languages/candidate_tests/german.tra candidate_languages/candidate_tests/greek.tra candidate_languages/candidate_tests/hebrew.tra candidate_languages/candidate_tests/italian.tra candidate_languages/candidate_tests/spanish.tra candidate_languages/candidate_tests/turkish.tra)
+
+Plaintext file(s): candidate_languages/train/*.tra (candidate_languages/train/arabic.tra candidate_languages/train/english.tra candidate_languages/train/esperanto.tra candidate_languages/train/french.tra candidate_languages/train/german.tra candidate_languages/train/greek.tra candidate_languages/train/hebrew.tra candidate_languages/train/italian.tra candidate_languages/train/spanish.tra candidate_languages/train/turkish.tra)
+
+Distribution: unigram
+DSLCC files? 0
+
+---
+
+0.0002	candidate_languages/candidate_tests/arabic.tra	candidate_languages/train/arabic.tra
+0.0406	candidate_languages/candidate_tests/arabic.tra	candidate_languages/train/english.tra
+0.0313	candidate_languages/candidate_tests/arabic.tra	candidate_languages/train/esperanto.tra
+0.0251	candidate_languages/candidate_tests/arabic.tra	candidate_languages/train/french.tra
+0.0239	candidate_languages/candidate_tests/arabic.tra	candidate_languages/train/german.tra
+0.0101	candidate_languages/candidate_tests/arabic.tra	candidate_languages/train/greek.tra
+0.0159	candidate_languages/candidate_tests/arabic.tra	candidate_languages/train/hebrew.tra
+0.0406	candidate_languages/candidate_tests/arabic.tra	candidate_languages/train/italian.tra
+0.0268	candidate_languages/candidate_tests/arabic.tra	candidate_languages/train/spanish.tra
+0.0211	candidate_languages/candidate_tests/arabic.tra	candidate_languages/train/turkish.tra
+RESULT:	candidate_languages/candidate_tests/arabic.tra	candidate_languages/train/arabic.tra	0.0002	0	10	0.1000
+	RANK 1:	candidate_languages/train/arabic.tra	0.000219087197755481
+	RANK 2:	candidate_languages/train/greek.tra	0.0100976513849759
+	RANK 3:	candidate_languages/train/hebrew.tra	0.015850535026416
+	RANK 4:	candidate_languages/train/turkish.tra	0.0210778418495047
+	RANK 5:	candidate_languages/train/german.tra	0.0239187982045826
+	RANK 6:	candidate_languages/train/french.tra	0.0250562530643536
+	RANK 7:	candidate_languages/train/spanish.tra	0.0267510915497409
+	RANK 8:	candidate_languages/train/esperanto.tra	0.0312708525292947
+	RANK 9:	candidate_languages/train/english.tra	0.0405586389380722
+	RANK 10:	candidate_languages/train/italian.tra	0.0406274178513127
+0.0405	candidate_languages/candidate_tests/english.tra	candidate_languages/train/arabic.tra
+0.0001	candidate_languages/candidate_tests/english.tra	candidate_languages/train/english.tra
+0.0057	candidate_languages/candidate_tests/english.tra	candidate_languages/train/esperanto.tra
+0.0086	candidate_languages/candidate_tests/english.tra	candidate_languages/train/french.tra
+0.0070	candidate_languages/candidate_tests/english.tra	candidate_languages/train/german.tra
+0.0329	candidate_languages/candidate_tests/english.tra	candidate_languages/train/greek.tra
+0.0114	candidate_languages/candidate_tests/english.tra	candidate_languages/train/hebrew.tra
+0.0060	candidate_languages/candidate_tests/english.tra	candidate_languages/train/italian.tra
+0.0106	candidate_languages/candidate_tests/english.tra	candidate_languages/train/spanish.tra
+0.0166	candidate_languages/candidate_tests/english.tra	candidate_languages/train/turkish.tra
+RESULT:	candidate_languages/candidate_tests/english.tra	candidate_languages/train/english.tra	0.0001	0	10	0.1000
+	RANK 1:	candidate_languages/train/english.tra	0.000121396311780725
+	RANK 2:	candidate_languages/train/esperanto.tra	0.00573889856787149
+	RANK 3:	candidate_languages/train/italian.tra	0.00601406602677814
+	RANK 4:	candidate_languages/train/german.tra	0.00699594250205616
+	RANK 5:	candidate_languages/train/french.tra	0.00858496647753718
+	RANK 6:	candidate_languages/train/spanish.tra	0.0105643452628662
+	RANK 7:	candidate_languages/train/hebrew.tra	0.011380973054456
+	RANK 8:	candidate_languages/train/turkish.tra	0.016609309550206
+	RANK 9:	candidate_languages/train/greek.tra	0.0328544471292723
+	RANK 10:	candidate_languages/train/arabic.tra	0.0404616088728093
+0.0321	candidate_languages/candidate_tests/esperanto.tra	candidate_languages/train/arabic.tra
+0.0057	candidate_languages/candidate_tests/esperanto.tra	candidate_languages/train/english.tra
+0.0001	candidate_languages/candidate_tests/esperanto.tra	candidate_languages/train/esperanto.tra
+0.0036	candidate_languages/candidate_tests/esperanto.tra	candidate_languages/train/french.tra
+0.0044	candidate_languages/candidate_tests/esperanto.tra	candidate_languages/train/german.tra
+0.0250	candidate_languages/candidate_tests/esperanto.tra	candidate_languages/train/greek.tra
+0.0093	candidate_languages/candidate_tests/esperanto.tra	candidate_languages/train/hebrew.tra
+0.0045	candidate_languages/candidate_tests/esperanto.tra	candidate_languages/train/italian.tra
+0.0048	candidate_languages/candidate_tests/esperanto.tra	candidate_languages/train/spanish.tra
+0.0091	candidate_languages/candidate_tests/esperanto.tra	candidate_languages/train/turkish.tra
+RESULT:	candidate_languages/candidate_tests/esperanto.tra	candidate_languages/train/esperanto.tra	0.0001	0	10	0.1000
+	RANK 1:	candidate_languages/train/esperanto.tra	0.000124683543535693
+	RANK 2:	candidate_languages/train/french.tra	0.00363409552836903
+	RANK 3:	candidate_languages/train/german.tra	0.00440709834456166
+	RANK 4:	candidate_languages/train/italian.tra	0.00452839507483554
+	RANK 5:	candidate_languages/train/spanish.tra	0.00479983178872532
+	RANK 6:	candidate_languages/train/english.tra	0.00566456228011576
+	RANK 7:	candidate_languages/train/turkish.tra	0.00908907109402704
+	RANK 8:	candidate_languages/train/hebrew.tra	0.0093356494586265
+	RANK 9:	candidate_languages/train/greek.tra	0.0249766737508546
+	RANK 10:	candidate_languages/train/arabic.tra	0.0321017117323129
+0.0253	candidate_languages/candidate_tests/french.tra	candidate_languages/train/arabic.tra
+0.0085	candidate_languages/candidate_tests/french.tra	candidate_languages/train/english.tra
+0.0034	candidate_languages/candidate_tests/french.tra	candidate_languages/train/esperanto.tra
+0.0001	candidate_languages/candidate_tests/french.tra	candidate_languages/train/french.tra
+0.0058	candidate_languages/candidate_tests/french.tra	candidate_languages/train/german.tra
+0.0227	candidate_languages/candidate_tests/french.tra	candidate_languages/train/greek.tra
+0.0109	candidate_languages/candidate_tests/french.tra	candidate_languages/train/hebrew.tra
+0.0072	candidate_languages/candidate_tests/french.tra	candidate_languages/train/italian.tra
+0.0042	candidate_languages/candidate_tests/french.tra	candidate_languages/train/spanish.tra
+0.0119	candidate_languages/candidate_tests/french.tra	candidate_languages/train/turkish.tra
+RESULT:	candidate_languages/candidate_tests/french.tra	candidate_languages/train/french.tra	0.0001	0	10	0.1000
+	RANK 1:	candidate_languages/train/french.tra	0.000126889069188405
+	RANK 2:	candidate_languages/train/esperanto.tra	0.00336798866142168
+	RANK 3:	candidate_languages/train/spanish.tra	0.00416269265109358
+	RANK 4:	candidate_languages/train/german.tra	0.00579504322518918
+	RANK 5:	candidate_languages/train/italian.tra	0.0072335448614225
+	RANK 6:	candidate_languages/train/english.tra	0.00854271458264471
+	RANK 7:	candidate_languages/train/hebrew.tra	0.010860103887717
+	RANK 8:	candidate_languages/train/turkish.tra	0.0118549846247851
+	RANK 9:	candidate_languages/train/greek.tra	0.0226799066305706
+	RANK 10:	candidate_languages/train/arabic.tra	0.025302516752773
+0.0241	candidate_languages/candidate_tests/german.tra	candidate_languages/train/arabic.tra
+0.0070	candidate_languages/candidate_tests/german.tra	candidate_languages/train/english.tra
+0.0044	candidate_languages/candidate_tests/german.tra	candidate_languages/train/esperanto.tra
+0.0062	candidate_languages/candidate_tests/german.tra	candidate_languages/train/french.tra
+0.0001	candidate_languages/candidate_tests/german.tra	candidate_languages/train/german.tra
+0.0235	candidate_languages/candidate_tests/german.tra	candidate_languages/train/greek.tra
+0.0066	candidate_languages/candidate_tests/german.tra	candidate_languages/train/hebrew.tra
+0.0103	candidate_languages/candidate_tests/german.tra	candidate_languages/train/italian.tra
+0.0067	candidate_languages/candidate_tests/german.tra	candidate_languages/train/spanish.tra
+0.0079	candidate_languages/candidate_tests/german.tra	candidate_languages/train/turkish.tra
+RESULT:	candidate_languages/candidate_tests/german.tra	candidate_languages/train/german.tra	0.0001	0	10	0.1000
+	RANK 1:	candidate_languages/train/german.tra	0.000116624369932727
+	RANK 2:	candidate_languages/train/esperanto.tra	0.00440613472034472
+	RANK 3:	candidate_languages/train/french.tra	0.00618060806084586
+	RANK 4:	candidate_languages/train/hebrew.tra	0.00663531974065232
+	RANK 5:	candidate_languages/train/spanish.tra	0.00674611778588189
+	RANK 6:	candidate_languages/train/english.tra	0.00700961292160339
+	RANK 7:	candidate_languages/train/turkish.tra	0.00787366015826337
+	RANK 8:	candidate_languages/train/italian.tra	0.0102628061056725
+	RANK 9:	candidate_languages/train/greek.tra	0.0234654890090171
+	RANK 10:	candidate_languages/train/arabic.tra	0.0241079990419195
+0.0102	candidate_languages/candidate_tests/greek.tra	candidate_languages/train/arabic.tra
+0.0308	candidate_languages/candidate_tests/greek.tra	candidate_languages/train/english.tra
+0.0229	candidate_languages/candidate_tests/greek.tra	candidate_languages/train/esperanto.tra
+0.0209	candidate_languages/candidate_tests/greek.tra	candidate_languages/train/french.tra
+0.0217	candidate_languages/candidate_tests/greek.tra	candidate_languages/train/german.tra
+0.0003	candidate_languages/candidate_tests/greek.tra	candidate_languages/train/greek.tra
+0.0114	candidate_languages/candidate_tests/greek.tra	candidate_languages/train/hebrew.tra
+0.0354	candidate_languages/candidate_tests/greek.tra	candidate_languages/train/italian.tra
+0.0238	candidate_languages/candidate_tests/greek.tra	candidate_languages/train/spanish.tra
+0.0091	candidate_languages/candidate_tests/greek.tra	candidate_languages/train/turkish.tra
+RESULT:	candidate_languages/candidate_tests/greek.tra	candidate_languages/train/greek.tra	0.0003	0	10	0.1000
+	RANK 1:	candidate_languages/train/greek.tra	0.000274777924932237
+	RANK 2:	candidate_languages/train/turkish.tra	0.00913965687076538
+	RANK 3:	candidate_languages/train/arabic.tra	0.0101978585344243
+	RANK 4:	candidate_languages/train/hebrew.tra	0.0113798875476246
+	RANK 5:	candidate_languages/train/french.tra	0.0208863762014685
+	RANK 6:	candidate_languages/train/german.tra	0.0216985246630239
+	RANK 7:	candidate_languages/train/esperanto.tra	0.0228723809016103
+	RANK 8:	candidate_languages/train/spanish.tra	0.0237820483711365
+	RANK 9:	candidate_languages/train/english.tra	0.0307685623710057
+	RANK 10:	candidate_languages/train/italian.tra	0.0354302611836481
+0.0196	candidate_languages/candidate_tests/hebrew.tra	candidate_languages/train/arabic.tra
+0.0099	candidate_languages/candidate_tests/hebrew.tra	candidate_languages/train/english.tra
+0.0085	candidate_languages/candidate_tests/hebrew.tra	candidate_languages/train/esperanto.tra
+0.0118	candidate_languages/candidate_tests/hebrew.tra	candidate_languages/train/french.tra
+0.0058	candidate_languages/candidate_tests/hebrew.tra	candidate_languages/train/german.tra
+0.0150	candidate_languages/candidate_tests/hebrew.tra	candidate_languages/train/greek.tra
+0.0004	candidate_languages/candidate_tests/hebrew.tra	candidate_languages/train/hebrew.tra
+0.0161	candidate_languages/candidate_tests/hebrew.tra	candidate_languages/train/italian.tra
+0.0114	candidate_languages/candidate_tests/hebrew.tra	candidate_languages/train/spanish.tra
+0.0093	candidate_languages/candidate_tests/hebrew.tra	candidate_languages/train/turkish.tra
+RESULT:	candidate_languages/candidate_tests/hebrew.tra	candidate_languages/train/hebrew.tra	0.0004	0	10	0.1000
+	RANK 1:	candidate_languages/train/hebrew.tra	0.000403280322635508
+	RANK 2:	candidate_languages/train/german.tra	0.00584283798623276
+	RANK 3:	candidate_languages/train/esperanto.tra	0.00854566409141518
+	RANK 4:	candidate_languages/train/turkish.tra	0.00925083867199928
+	RANK 5:	candidate_languages/train/english.tra	0.0098869140660867
+	RANK 6:	candidate_languages/train/spanish.tra	0.0114195717058002
+	RANK 7:	candidate_languages/train/french.tra	0.011800535113383
+	RANK 8:	candidate_languages/train/greek.tra	0.0150292916588236
+	RANK 9:	candidate_languages/train/italian.tra	0.0161227668165394
+	RANK 10:	candidate_languages/train/arabic.tra	0.0196325121497653
+0.0412	candidate_languages/candidate_tests/italian.tra	candidate_languages/train/arabic.tra
+0.0064	candidate_languages/candidate_tests/italian.tra	candidate_languages/train/english.tra
+0.0050	candidate_languages/candidate_tests/italian.tra	candidate_languages/train/esperanto.tra
+0.0076	candidate_languages/candidate_tests/italian.tra	candidate_languages/train/french.tra
+0.0104	candidate_languages/candidate_tests/italian.tra	candidate_languages/train/german.tra
+0.0376	candidate_languages/candidate_tests/italian.tra	candidate_languages/train/greek.tra
+0.0171	candidate_languages/candidate_tests/italian.tra	candidate_languages/train/hebrew.tra
+0.0001	candidate_languages/candidate_tests/italian.tra	candidate_languages/train/italian.tra
+0.0062	candidate_languages/candidate_tests/italian.tra	candidate_languages/train/spanish.tra
+0.0191	candidate_languages/candidate_tests/italian.tra	candidate_languages/train/turkish.tra
+RESULT:	candidate_languages/candidate_tests/italian.tra	candidate_languages/train/italian.tra	0.0001	0	10	0.1000
+	RANK 1:	candidate_languages/train/italian.tra	0.000127103454905373
+	RANK 2:	candidate_languages/train/esperanto.tra	0.00497042922601387
+	RANK 3:	candidate_languages/train/spanish.tra	0.00622019922179987
+	RANK 4:	candidate_languages/train/english.tra	0.0063757054325997
+	RANK 5:	candidate_languages/train/french.tra	0.00763202066241799
+	RANK 6:	candidate_languages/train/german.tra	0.010355308843454
+	RANK 7:	candidate_languages/train/hebrew.tra	0.0171420612251224
+	RANK 8:	candidate_languages/train/turkish.tra	0.0191340637715011
+	RANK 9:	candidate_languages/train/greek.tra	0.0375679139927506
+	RANK 10:	candidate_languages/train/arabic.tra	0.041209836861931
+0.0279	candidate_languages/candidate_tests/spanish.tra	candidate_languages/train/arabic.tra
+0.0106	candidate_languages/candidate_tests/spanish.tra	candidate_languages/train/english.tra
+0.0047	candidate_languages/candidate_tests/spanish.tra	candidate_languages/train/esperanto.tra
+0.0045	candidate_languages/candidate_tests/spanish.tra	candidate_languages/train/french.tra
+0.0067	candidate_languages/candidate_tests/spanish.tra	candidate_languages/train/german.tra
+0.0259	candidate_languages/candidate_tests/spanish.tra	candidate_languages/train/greek.tra
+0.0118	candidate_languages/candidate_tests/spanish.tra	candidate_languages/train/hebrew.tra
+0.0057	candidate_languages/candidate_tests/spanish.tra	candidate_languages/train/italian.tra
+0.0001	candidate_languages/candidate_tests/spanish.tra	candidate_languages/train/spanish.tra
+0.0120	candidate_languages/candidate_tests/spanish.tra	candidate_languages/train/turkish.tra
+RESULT:	candidate_languages/candidate_tests/spanish.tra	candidate_languages/train/spanish.tra	0.0001	0	10	0.1000
+	RANK 1:	candidate_languages/train/spanish.tra	9.79634437536944e-05
+	RANK 2:	candidate_languages/train/french.tra	0.00445748704524243
+	RANK 3:	candidate_languages/train/esperanto.tra	0.0047257693478408
+	RANK 4:	candidate_languages/train/italian.tra	0.0056679270003223
+	RANK 5:	candidate_languages/train/german.tra	0.00672838572657772
+	RANK 6:	candidate_languages/train/english.tra	0.0106139262141142
+	RANK 7:	candidate_languages/train/hebrew.tra	0.0118121821394383
+	RANK 8:	candidate_languages/train/turkish.tra	0.0119944894712143
+	RANK 9:	candidate_languages/train/greek.tra	0.0258880503319799
+	RANK 10:	candidate_languages/train/arabic.tra	0.0279206748149843
+0.0207	candidate_languages/candidate_tests/turkish.tra	candidate_languages/train/arabic.tra
+0.0162	candidate_languages/candidate_tests/turkish.tra	candidate_languages/train/english.tra
+0.0086	candidate_languages/candidate_tests/turkish.tra	candidate_languages/train/esperanto.tra
+0.0114	candidate_languages/candidate_tests/turkish.tra	candidate_languages/train/french.tra
+0.0083	candidate_languages/candidate_tests/turkish.tra	candidate_languages/train/german.tra
+0.0109	candidate_languages/candidate_tests/turkish.tra	candidate_languages/train/greek.tra
+0.0092	candidate_languages/candidate_tests/turkish.tra	candidate_languages/train/hebrew.tra
+0.0184	candidate_languages/candidate_tests/turkish.tra	candidate_languages/train/italian.tra
+0.0114	candidate_languages/candidate_tests/turkish.tra	candidate_languages/train/spanish.tra
+0.0001	candidate_languages/candidate_tests/turkish.tra	candidate_languages/train/turkish.tra
+RESULT:	candidate_languages/candidate_tests/turkish.tra	candidate_languages/train/turkish.tra	0.0001	0	10	0.1000
+	RANK 1:	candidate_languages/train/turkish.tra	0.00012170542808385
+	RANK 2:	candidate_languages/train/german.tra	0.00825863759398789
+	RANK 3:	candidate_languages/train/esperanto.tra	0.00860239685300861
+	RANK 4:	candidate_languages/train/hebrew.tra	0.00924783250981072
+	RANK 5:	candidate_languages/train/greek.tra	0.0108650492474198
+	RANK 6:	candidate_languages/train/french.tra	0.0114075524168078
+	RANK 7:	candidate_languages/train/spanish.tra	0.0114160316753787
+	RANK 8:	candidate_languages/train/english.tra	0.0162443633167783
+	RANK 9:	candidate_languages/train/italian.tra	0.0183895358128831
+	RANK 10:	candidate_languages/train/arabic.tra	0.0207317106262567
+
+CIPHERS: 10	CORRECT: 0	ACCURACY: 0.0000	MEAN RECIPROCAL RANK: 0.1000	MEAN CPU TIME: 0.0905

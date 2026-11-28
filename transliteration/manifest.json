@@ -1,0 +1,22 @@
+{
+  "dataset": "Ched-ai/voynich-transliterations",
+  "config": "cd",
+  "split": "train",
+  "revision": "main",
+  "source_records": 2196,
+  "processed_records": 2196,
+  "output": "transliteration/currier.tra",
+  "processing": {
+    "removed_annotations": [
+      "<%>",
+      "<$>"
+    ],
+    "boundary_markers_replaced_with_spaces": [
+      ".",
+      "<->",
+      "<~>"
+    ],
+    "digits_preserved": true,
+    "unknown_marker_preserved": "?"
+  }
+}
